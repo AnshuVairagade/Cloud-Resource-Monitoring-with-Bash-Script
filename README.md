@@ -2,6 +2,9 @@
 
 A lightweight **Bash automation tool** to quickly list AWS resources across services and regions using the AWS CLI. This script improves visibility into cloud infrastructure and supports cost monitoring and operational audits.
 
+# ⚙️ Technical Archeitecture Daigram
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c7ba47c2-59da-4ad3-a2b3-8ce34ceda99e" />
+
 ---
 
 ## 📌 Overview
